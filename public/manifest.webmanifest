@@ -1,0 +1,25 @@
+{
+  "name": "Perú de Agentes",
+  "short_name": "Perú de Agentes",
+  "description": "Mapa 3D del Perú donde cada animal es una IA: tokens, costo, latencia y errores de tus proyectos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9e5de",
+  "theme_color": "#d62230",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

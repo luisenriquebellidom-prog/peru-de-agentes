@@ -1,0 +1,104 @@
+{
+  "_nota": "Los 16 animales del mapa. Cada animal representa un MODELO: el gasto de todos tus proyectos que usan ese modelo se suma en él. 'modelos' asigna modelos a animales: gana el patrón más largo contenido en el nombre del modelo. Un modelo sin regla va a un animal fijo de la región de su proveedor (siempre el mismo para ese modelo).",
+  "agentes": [
+    {
+      "id": "pelicano",
+      "nombre": "Pelícano",
+      "region": "costa"
+    },
+    {
+      "id": "lobo",
+      "nombre": "Lobo marino",
+      "region": "costa"
+    },
+    {
+      "id": "pinguino",
+      "nombre": "Pingüino",
+      "region": "costa"
+    },
+    {
+      "id": "cuy",
+      "nombre": "Cuy",
+      "region": "sierra"
+    },
+    {
+      "id": "llama",
+      "nombre": "Llama",
+      "region": "sierra"
+    },
+    {
+      "id": "zorro",
+      "nombre": "Zorro",
+      "region": "sierra"
+    },
+    {
+      "id": "vicuna",
+      "nombre": "Vicuña",
+      "region": "sierra"
+    },
+    {
+      "id": "jaguar",
+      "nombre": "Jaguar",
+      "region": "selva"
+    },
+    {
+      "id": "guacamayo",
+      "nombre": "Guacamayo",
+      "region": "selva"
+    },
+    {
+      "id": "mono",
+      "nombre": "Mono",
+      "region": "selva"
+    },
+    {
+      "id": "delfin",
+      "nombre": "Delfín",
+      "region": "costa"
+    },
+    {
+      "id": "tortuga",
+      "nombre": "Tortuga marina",
+      "region": "costa"
+    },
+    {
+      "id": "oso",
+      "nombre": "Oso de anteojos",
+      "region": "sierra"
+    },
+    {
+      "id": "vizcacha",
+      "nombre": "Vizcacha",
+      "region": "sierra"
+    },
+    {
+      "id": "tucan",
+      "nombre": "Tucán",
+      "region": "selva"
+    },
+    {
+      "id": "perezoso",
+      "nombre": "Perezoso",
+      "region": "selva"
+    }
+  ],
+  "proveedores": {
+    "anthropic": "costa",
+    "openai": "sierra",
+    "google": "selva"
+  },
+  "modelos": [
+    {
+      "patron": "claude-haiku",
+      "agente": "pelicano"
+    },
+    {
+      "patron": "claude-sonnet",
+      "agente": "lobo"
+    },
+    {
+      "patron": "claude-opus",
+      "agente": "pinguino"
+    }
+  ]
+}

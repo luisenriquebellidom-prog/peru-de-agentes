@@ -1,0 +1,55 @@
+# Claves y variables de entorno: nunca al repositorio
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+
+# Builds y cachés (cuando agregues Next.js)
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Supabase
+.branches/
+.temp/
+supabase/.temp/
+
+# Registros y temporales
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+tmp/
+temp/
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datos locales del servidor (eventos guardados)
+datos/
+__pycache__/
+
+# Herramientas locales del editor/asistente
+.claude/
+CLAUDE.local.md

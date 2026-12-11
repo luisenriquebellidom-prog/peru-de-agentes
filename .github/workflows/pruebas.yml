@@ -1,0 +1,31 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+# El token de Actions solo puede leer el repositorio.
+permissions:
+  contents: read
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: Sin llaves ni archivos privados
+        run: npm run revisar
+      - name: El servidor arranca y responde
+        run: |
+          GUARDAR_EVENTOS=0 node servidor/index.js &
+          sleep 1
+          curl -fsS http://127.0.0.1:4321/salud
+          curl -fsS -X POST http://127.0.0.1:4321/evento -H 'Content-Type: application/json' \
+            -d '{"modelo":"claude-haiku-5-5","tokens_in":10,"tokens_out":5}'

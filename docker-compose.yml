@@ -1,0 +1,27 @@
+# Para cualquier VPS con Docker. Lo más fácil:  bash vps/docker.sh
+# (crea datos/.env con tu dominio, tu clave de acceso y tu token, y levanta todo).
+services:
+  mapa:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - ./datos:/app/datos
+    expose:
+      - "4321"
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMINIO: ${DOMINIO:?Falta DOMINIO. Usa bash vps/docker.sh}
+    volumes:
+      - ./vps/Caddyfile.docker:/etc/caddy/Caddyfile:ro
+      - caddy_datos:/data
+      - caddy_config:/config
+    depends_on:
+      - mapa
+volumes:
+  caddy_datos:
+  caddy_config:

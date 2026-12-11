@@ -1,0 +1,7 @@
+# Siempre LF en el repositorio, también en Windows. Los scripts .sh/.command se rompen con CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.ico binary
+*.gif binary
+*.woff2 binary

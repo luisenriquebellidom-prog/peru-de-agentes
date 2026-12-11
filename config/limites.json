@@ -1,0 +1,7 @@
+{
+  "_nota": "Límites con los que arranca el mapa la primera vez. Después los cambias desde el mapa (sección «Gasto mensual y límites») y se guardan en datos/limites.json; este archivo ya no se usa. ambito: 'total', 'agente:<id>', 'proyecto:<nombre>', 'region:costa|sierra|selva' o 'proveedor:<nombre>'. medida: 'usd' o 'tokens'. periodo: 'hora', 'dia' o 'mes' (calendario, hora local). umbrales: en qué fracción del tope avisa. Con pausar=true, al llegar al 100% las tareas que mandas desde el mapa quedan en pausa y GET /permiso responde permitido=false. Ningún límite corta las llamadas de tus proyectos: solo avisan. El freno real es el límite de gasto en la consola de tu proveedor.",
+  "limites": [
+    { "id": "diario-total",  "ambito": "total", "medida": "usd", "periodo": "dia", "tope": 2,  "umbrales": [0.5, 0.8, 1], "pausar": false },
+    { "id": "mensual-total", "ambito": "total", "medida": "usd", "periodo": "mes", "tope": 20, "umbrales": [0.5, 0.8, 1], "pausar": false }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "peru-de-agentes",
+  "version": "1.13.0",
+  "description": "Peru de Agentes: 3D map for AI agent observability. Tracks tokens, cost, latency and errors of your real LLM calls (Claude, OpenAI, Gemini, DeepSeek, Grok, Mistral, Groq, Ollama). Local, zero dependencies.",
+  "type": "module",
+  "license": "PolyForm-Shield-1.0.0",
+  "author": "Luis Enrique Bellido Machahuay",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node servidor/index.js",
+    "iniciar": "node servidor/index.js --abrir",
+    "test": "node --test",
+    "simular": "node ejemplos/simular.mjs",
+    "limpiar": "node ejemplos/limpiar.mjs",
+    "probar": "node ejemplos/proyecto-prueba.mjs",
+    "revisar": "node scripts/revisar-publicacion.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "llm",
+    "observability",
+    "token-tracking",
+    "cost-monitoring",
+    "latency",
+    "anthropic",
+    "openai",
+    "gemini",
+    "deepseek",
+    "ollama",
+    "3d-map",
+    "threejs",
+    "nodejs",
+    "peru"
+  ]
+}

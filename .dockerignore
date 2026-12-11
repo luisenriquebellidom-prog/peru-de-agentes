@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+datos
+.git
+node_modules
+docs/demo.gif
+docs/capturas
