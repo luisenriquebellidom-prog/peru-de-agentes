@@ -22,7 +22,7 @@ Product Builder y desarrollador full-stack asistido por IA. Construyo productos 
 Node.js · JavaScript/TypeScript · Three.js · PWA · APIs de LLM
 
 ## Contacto
-[LinkedIn](https://www.linkedin.com/in/TU-PERFIL)
+[LinkedIn](https://www.linkedin.com/in/luis-enrique-bellido-machahuay-632b0b34b)
 ```
 
 Sin ciudad, teléfono ni email personal, a propósito. Cambia `TU-PERFIL` por tu perfil de LinkedIn antes de publicar.
