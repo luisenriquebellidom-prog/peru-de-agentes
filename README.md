@@ -6,7 +6,7 @@ Un mapa 3D del Perú para ver en qué gastas IA. **Cada animal es un modelo**: t
 
 [![Pruebas](https://github.com/luisenriquebellidom-prog/peru-de-agentes/actions/workflows/pruebas.yml/badge.svg)](https://github.com/luisenriquebellidom-prog/peru-de-agentes/actions/workflows/pruebas.yml)
 
-Un proyecto de **Avasol Tech & AI**. Producto y desarrollo: **Luis Enrique Bellido Machahuay**.
+Un proyecto de **Avasol Tech & AI**. Producto y desarrollo: **Luis Enrique Bellido Machahuay** ([LinkedIn](https://www.linkedin.com/in/luis-enrique-bellido-machahuay-632b0b34b)).
 
 ![Demo del mapa](docs/demo.gif)
 
